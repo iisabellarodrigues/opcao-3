@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogos Favoritos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section id="telaLogin" class="painel">
+      <h1>Login</h1>
+
+      <form id="formLogin">
+        <label for="usuario">Usuário</label>
+        <input type="text" id="usuario" placeholder="Digite o usuário">
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" placeholder="Digite a senha">
+
+        <button type="submit">Acessar</button>
+      </form>
+
+      <p id="erroLogin" class="erro"></p>
+    </section>
+
+    <section id="telaPrincipal" class="painel oculto">
+      <h1>Jogos favoritos</h1>
+
+      <form id="formJogo">
+        <label for="nomeJogo">Nome do jogo</label>
+        <input type="text" id="nomeJogo" placeholder="Digite um jogo favorito">
+
+        <div class="botoes">
+          <button type="button" id="btnAdicionarFim">Adicionar ao final</button>
+          <button type="button" id="btnAdicionarInicio">Adicionar ao início</button>
+        </div>
+      </form>
+
+      <p id="erroCrud" class="erro"></p>
+
+      <ul id="listaJogos"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
